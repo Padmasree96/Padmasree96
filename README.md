@@ -17,7 +17,7 @@ class Padmasree:
         self.username    = "Padmasree96"
         self.location    = "Tamil Nadu, India 🇮🇳"
         self.degree      = "B.Tech – AI & Data Science (KIOT)"
-        self.cgpa        = "8.0 / 10"
+        self.cgpa        = "8.27 / 10"
         self.email       = "padmasreer96@gmail.com"
 
         self.stack = [
