@@ -1,87 +1,220 @@
-<img src="assets/hero.svg" width="100%" alt="Padma Sree Rajavel"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Padmasree%20R&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20%26%20Data%20Science%20Student%20%7C%20ML%20Enthusiast%20%7C%20Building%20Models%20That%20Matter&descAlignY=62&descSize=16" width="100%"/>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/padma-sree-rajavel-661400329/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://huggingface.co/PADMASREE69"><img src="https://img.shields.io/badge/Hugging%20Face-FF9D00?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face"/></a>
-  <a href="mailto:padmasreer96@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hi+there%2C+I'm+Padmasree+Rajavel+%F0%9F%91%8B;AI+%26+Data+Science+Student+%40+KIOT;ML+%7C+Data+Analytics+%7C+LLM+Workflows;Bui+lding+models+that+forecast+%26+solve+real+problems" alt="Typing SVG" />
+</div>
 
-<img src="assets/h-about.svg" width="100%" alt="About Me"/>
+<br/>
 
-- 🎓 B.Tech **Artificial Intelligence & Data Science** student at KIOT (CGPA **8.09 / 10**)
-- 🤖 Working with **Machine Learning, Deep Learning, NLP and LLMs**
-- 💼 Former **AI Engineer Intern** at Flyyy.ai
-- 📍 Salem, Tamil Nadu, India
+<img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
 
-<img src="assets/h-skills.svg" width="100%" alt="Tech Stack"/>
+```python
+# about_me.py
 
-<p align="center"><b>Languages, ML/DL and Tools</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,c,mysql,tensorflow,pytorch,sklearn,fastapi,react,postman,git,github&perline=6" alt="Python, Java, C, SQL, TensorFlow, PyTorch, Scikit-learn, FastAPI, React, Postman, Git, GitHub"/>
-</p>
+class Padmasree:
+    def __init__(self):
+        self.name        = "Padmasree R"
+        self.username    = "Padmasree96"
+        self.location    = "Tamil Nadu, India 🇮🇳"
+        self.degree      = "B.Tech – AI & Data Science (KIOT)"
+        self.cgpa        = "8.27 / 10"
+        self.email       = "padmasreer96@gmail.com"
 
-<p align="center"><b>Core Skills and Data</b></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Machine%20Learning-7C3AED?style=for-the-badge" alt="Machine Learning"/>
-  <img src="https://img.shields.io/badge/Deep%20Learning-DB2777?style=for-the-badge" alt="Deep Learning"/>
-  <img src="https://img.shields.io/badge/SQL-2563EB?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
-  <img src="https://img.shields.io/badge/JSON-374151?style=for-the-badge&logo=json&logoColor=white" alt="JSON"/>
-  <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/Power%20BI-B45309?style=for-the-badge" alt="Power BI"/>
-</p>
+        self.stack = [
+            "Python", "Scikit-learn", "Pandas", "NumPy",
+            "Power BI", "LangChain", "LangGraph", "n8n",
+            "Java", "PHP", "MySQL", "Databricks"
+        ]
 
-<p align="center"><b>Generative AI and LLMs</b></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Hugging%20Face-FF9D00?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face"/>
-  <img src="https://img.shields.io/badge/Ollama-111827?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"/>
-  <img src="https://img.shields.io/badge/Llama%203.2-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="Llama 3.2"/>
-  <img src="https://img.shields.io/badge/nomic--embed--text-4F46E5?style=for-the-badge" alt="nomic-embed-text"/>
-  <img src="https://img.shields.io/badge/all--MiniLM-0D9488?style=for-the-badge" alt="all-MiniLM"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
-  <img src="https://img.shields.io/badge/LangGraph-0E7490?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph"/>
-  <img src="https://img.shields.io/badge/RAG-9333EA?style=for-the-badge" alt="RAG"/>
-  <img src="https://img.shields.io/badge/Prompt%20Engineering-C2410C?style=for-the-badge" alt="Prompt Engineering"/>
-</p>
+        self.currently_learning = [
+            "LLM fine-tuning & RAG pipelines",
+            "Advanced Deep Learning (RNN, LSTM, GANs)",
+            "MLOps & model deployment",
+            "LangGraph agentic workflows"
+        ]
 
-<img src="assets/h-exp.svg" width="100%" alt="Experience"/>
+        self.fun_fact  = "I won 3rd Prize at a 24-hr Hackathon ⚡"
 
-### 🏢 AI Engineer Intern · Flyyy.ai
-`Mar 2026 – Aug 2026` · `Remote, Chennai`
+    def motto(self):
+        return "Train hard. Predict better. Deploy smarter. 🚀"
 
-- 🛡️ Built **Flyyy Compliance Automation**, an ISO 27001/42001 and DPDP Act certification platform with automated evidence verification across Data, AI and ML Governance modules.
-- 📐 Prototyped an AI tool that extracts material needs from AutoCAD drawings and automates vendor selection and email outreach.
+me = Padmasree()
+print(me.motto())
+```
 
-<img src="assets/h-proj.svg" width="100%" alt="Featured Projects"/>
+<br clear="right"/>
 
-<p align="center">
-  <a href="https://huggingface.co/spaces/PADMASREE69/Resume_Filtering"><img src="assets/p-resume.svg" width="49%" alt="Resume Filtering System"/></a>
-  <a href="https://github.com/Padmasree96/SnapSpendAI"><img src="assets/p-snap.svg" width="49%" alt="SnapSpend AI"/></a>
-  <a href="https://github.com/Padmasree96/Rag_Search"><img src="assets/p-rag.svg" width="49%" alt="RAG Search Experiments"/></a>
-  <a href="https://github.com/Padmasree96/hospital-readmission-prediction"><img src="assets/p-hosp.svg" width="49%" alt="Hospital Readmission Prediction"/></a>
-  <a href="https://github.com/Padmasree96/BDA-Smart-Healthcare-Analysis"><img src="assets/p-icu.svg" width="49%" alt="Smart Healthcare Monitoring"/></a>
-  <a href="https://github.com/Padmasree96/An-AI-Powered-Car-Price-Predictor"><img src="assets/p-car.svg" width="49%" alt="Car Price Predictor"/></a>
-</p>
+---
 
-<p align="center">📚 Practice: <a href="https://github.com/Padmasree96/Python_Practice">Python, ML & DL</a> · <a href="https://github.com/Padmasree96/SQL_Practices">SQL</a></p>
+## 🛠️ Tech Stack
 
-<img src="assets/h-ach.svg" width="100%" alt="Achievements"/>
+**Languages**
 
-<p align="center">
-  <img src="assets/a-hack.svg" width="49%" alt="3rd Prize, 24-Hour Hackathon"/>
-  <img src="assets/a-db.svg" width="49%" alt="Databricks Fundamentals Certification"/>
-  <img src="assets/a-ml.svg" width="49%" alt="Machine Learning Training Certificate"/>
-  <img src="assets/a-cr.svg" width="49%" alt="Certificate of Appreciation"/>
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-<img src="assets/h-edu.svg" width="100%" alt="Education"/>
+**ML / AI & Data Science**
 
-| 📜 Degree | 🏛️ Institution | 📅 Year | 🎯 CGPA |
-|:--|:--|:--:|:--:|
-| B.Tech – AI & Data Science | Knowledge Institute of Technology | 2023 – 2027 | 8.09 / 10 (up to Sem VI) |
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 
-<img src="assets/h-con.svg" width="100%" alt="Connect With Me"/>
+**Visualization & BI**
 
-<p align="center">📧 padmasreer96@gmail.com · 💻 <a href="https://github.com/Padmasree96">github.com/Padmasree96</a></p>
-<p align="center"><i>Train hard. Predict better. Deploy smarter. 🚀</i></p>
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+
+**Cloud & Platforms**
+
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+
+**Databases**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+  <a href="https://github.com/Padmasree96">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Padmasree96&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
+  </a>
+  <a href="https://github.com/Padmasree96">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Padmasree96&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
+  </a>
+</div>
+
+---
+
+## 🔥 GitHub Streak
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Padmasree96&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10" alt="GitHub Streak"/>
+</div>
+
+---
+
+## 📈 Contribution Graph
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Padmasree96&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" alt="Activity Graph" width="100%"/>
+</div>
+
+---
+
+## 🏆 Trophy Wall
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Padmasree96&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4" alt="GitHub Trophies"/>
+</div>
+
+---
+
+## 💼 Experience & Recognition
+
+<details>
+<summary>🏢 <strong>Codebind Technologies</strong> — Web Development Intern · 2023–2024 · Tamil Nadu</summary>
+
+> `HTML` `CSS` `JavaScript` `MySQL` `Full-Stack`
+
+- Built a complete full-stack e-commerce application with product listings, user authentication, and admin panel.
+- Implemented dynamic front-end interfaces using HTML, CSS, and vanilla JavaScript.
+- Designed and optimized MySQL database schemas for product and order management.
+- Gained hands-on experience with end-to-end web development workflows.
+
+</details>
+
+<details>
+<summary>🎓 <strong>Live Wire</strong> — Machine Learning Training · 2023–2024 · Tamil Nadu</summary>
+
+> `Python` `Scikit-learn` `Data Science` `ML Algorithms`
+
+- Completed structured, industry-aligned training in Data Science and Machine Learning.
+- Worked through supervised learning algorithms: Linear Regression, Logistic Regression, Decision Trees, KNN.
+- Applied Python, Pandas, NumPy, and Scikit-learn on real-world datasets for end-to-end model building.
+- Strengthened foundation in feature engineering, EDA, and model evaluation metrics.
+
+</details>
+
+---
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+| 🗂️ Project | 🛠️ Stack | ✨ Highlights |
+|:---|:---|:---|
+| [🚗 **Car Price Prediction**](https://github.com/Padmasree96) | Python · Scikit-learn · Pandas | Regression model achieving **92% R²**; feature-engineered dataset with cross-validation |
+| [🎙️ **AI Voice Note Summarizer**](https://github.com/Padmasree96) | Python · NLP · Speech Transcription | Audio-to-text pipeline with intelligent summary generation via text preprocessing & sequence handling |
+| [🦠 **COVID-19 Analytics Dashboard**](https://github.com/Padmasree96) | Power BI | Interactive global dashboard with dynamic KPI filters and trend visualizations |
+| [🌿 **Herbal E-Commerce App**](https://github.com/Padmasree96) | PHP · MySQL · HTML/CSS | Scalable full-stack commerce app with secure auth, product workflows & admin management |
+
+</div>
+
+---
+
+## 🏅 Achievements
+
+<div align="center">
+
+| 🏷️ | Achievement | Details |
+|:---:|:---|:---|
+| 🥉 | **3rd Prize – 24-Hour Hackathon** | Built a Wireless Power Transmission model for Electric Vehicles under strict time constraints |
+| 🎖️ | **Databricks Fundamentals Certification** | Covered Data Intelligence, Data Warehousing & Lakehouse architecture |
+| 🏅 | **Machine Learning Training Certificate** | Live Wire – Python, Scikit-learn, Data Science end-to-end |
+| 🌟 | **Certificate of Appreciation – Dept. of AI & DS** | Recognized for outstanding contributions as Class Representative |
+
+</div>
+
+---
+
+## 🎓 Education
+
+<div align="center">
+
+| 📜 Degree | 🏛️ Institution | 📅 Year | 🎯 Score |
+|:---|:---|:---:|:---:|
+| B.Tech – Artificial Intelligence & Data Science | Knowledge Institute of Technology | 2023 – 2027 | 8.0 / 10 CGPA |
+
+**Relevant Coursework:** Machine Learning · Deep Learning · Data Analytics & Visualization · Data Structures & Algorithms
+
+</div>
+
+---
+
+## 🧠 Currently Learning
+
+```
+🤖 LLM Fine-tuning     → LoRA, PEFT, prompt engineering, RLHF
+🔗 RAG Pipelines       → LangChain, LangGraph, vector stores, retrieval strategies
+🧱 Deep Learning       → RNN, LSTM, GANs, Transformers, attention mechanisms
+⚙️  MLOps              → model deployment, CI/CD for ML, monitoring
+🤝 Agentic AI          → LangGraph multi-agent workflows, tool-calling, n8n automation
+```
+
+---
+
+## 📬 Connect With Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Padmasree%20R-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/padma-sree-rajavel-661400329/)
+[![GitHub](https://img.shields.io/badge/GitHub-Padmasree96-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Padmasree96)
+[![Email](https://img.shields.io/badge/Email-padmasreer96%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:padmasreer96@gmail.com)
+[![Profile Views](https://komarev.com/ghpvc/?username=Padmasree96&color=70a5fd&style=flat-square&label=Profile+Views)](https://github.com/Padmasree96)
+
+</div>
+
+---
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%"/>
+
